@@ -1,15 +1,39 @@
-=== link:Home[Home]
+==== Introduction
 
-==== link:overview[Resource Overview]
+* link:introduction-what-is-devonfw[What is devonfw?]
 
-==== link:introduction[Framework Introduction]
+* link:introduction-why-should-i-use-devonfw[Why should I use devonfw?]
 
-==== link:ide[IDE Setup]
+* https://github.com/devonfw/ide/wiki/setup[devonfw-ide Dowload and Setup]
 
-==== link:jumpthequeue[JumpTheQueue Tutorial App]
+---
 
-==== link:mythaistar[MyThaiStar Sample App]
+==== For Students and Junior Engineers:
 
-==== link:architecture[Architecture]
+// * link:guide-enterprise-dev-basics[Basics of Enterprise Software Development.]
 
-==== link:further-information[Further Information]
+* link:guide-first-application[Build your first devonfw application.]
+
+* link:guide-sample-application[Explore the devonfw sample application.]
+
+==== For Senior Engineers and Architects:
+
+* link:guide-sample-application[Explore the devonfw sample application.]
+
+==== For Team Leaders and Product Ambassadors:
+
+// * link:guide-team-start[Get a team set up and running with devonfw.]
+
+* https://github.com/devonfw/solicitor[License management for OSS projects.]
+
+---
+
+==== Further Information
+
+* link:further-info-repo-overview[Repository Overview]
+
+* link:further-info-community-links[Community Links]
+
+* https://github.com/devonfw/.github/blob/master/CONTRIBUTING.asciidoc[Contributing]
+
+* https://github.com/devonfw/.github/blob/master/CODE_OF_CONDUCT.asciidoc[Code of Conduct]
